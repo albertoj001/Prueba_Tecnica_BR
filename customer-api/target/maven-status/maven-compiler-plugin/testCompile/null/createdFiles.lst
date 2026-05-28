@@ -1,0 +1,6 @@
+com\empresa\customer\resource\CustomerResourceTest.class
+com\empresa\customer\resource\CustomerResourceTest$GetAllTests.class
+com\empresa\customer\resource\CustomerResourceTest$PostTests.class
+com\empresa\customer\resource\CustomerResourceTest$PatchTests.class
+com\empresa\customer\resource\CustomerResourceTest$DeleteTests.class
+com\empresa\customer\resource\CustomerResourceTest$GetByIdTests.class
